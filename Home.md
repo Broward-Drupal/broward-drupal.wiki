@@ -1,5 +1,9 @@
 ### Welcome to the Broward-Drupal Wiki!
-Here you will find information about the Relativity project.
-The first project using Drupal 8 and Relativity, done by the Drupal User group DBUG in Florida, USA.
+This Wiki provides information about the Relativity project.  
+A project using Drupal 8 and Relativity.
+By the Drupal User group [DBUG](https://groups.drupal.org/broward-drupal).
 
-The Wiki will give you insight into the project, the tools used and the DBUG user group.
+The documentation includes:
+1. [project documentation](https://github.com/iribarne/broward-drupal/wiki/1.-Project-documentation ) - project goals, current status, project design, project management
+2. [tools and frameworks](https://github.com/iribarne/broward-drupal/wiki/2.-Tools-and-Frameworks) - which tools and frameworks are used and why
+3. [DBUG user group](https://github.com/iribarne/broward-drupal/wiki/3.-Drupal-Broward-User-Group) - who are we, what drives us, and why do we use Drupal
