@@ -1,4 +1,4 @@
-### Welcome to the Broward-Drupal Wiki!
+![HOME DBUG Drupal User group](https://github.com/dportier/Brickwork/blob/master/img/header-home.png)  
 This Wiki provides information about the Relativity project.  
 A project using Drupal 8 and Relativity.
 By the Drupal User group [DBUG](https://groups.drupal.org/broward-drupal).
