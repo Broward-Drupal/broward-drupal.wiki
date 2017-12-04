@@ -32,4 +32,19 @@ From the screenshot, you will notice several tabbed options:
 
 The items in the tabbed options are separate content types built in to the event as entity references.
 
-  
+What follows is the naming convention based on the "even" machine name:
+
+**Event Content Type Machine Name**: even
+
+
+Fields | Field Type | Field Name
+-- | -- | --
+Title | Default |  |
+Body | Long text, formatted | even_body
+Event Day | Entity reference to eday | even_eday_ref
+Featured Speaker | Entity reference to fspk | even_fspk_ref
+Schedule Item | Entity reference to sitm | even_sitm_ref
+Sponsor | Entity reference to spon | even_spon_ref
+Time Slot | Entity reference to tslo | even_tslo_ref
+Venue | Entity reference to venu | even_venu_ref
+Image Gallery | Entity reference to igal | even_igal_ref
